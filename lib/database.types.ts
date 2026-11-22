@@ -606,6 +606,7 @@ export type Database = {
     };
     Views: { [_ in never]: never };
     Functions: {
+      get_next_uh_book_code: { Args: Record<never, never>; Returns: string };
       link_member_referral: { Args: { p_member_id: string; p_referral_code: string }; Returns: boolean };
       is_admin_login_limited: { Args: { p_identifier_hash: string }; Returns: boolean };
       record_admin_login_failure: { Args: { p_identifier_hash: string }; Returns: boolean };
